@@ -13,6 +13,7 @@ from autogalaxy.util.plot_utils import plot_array, plot_grid, fits_array
 
 from autoarray.dataset.plot.imaging_plots import (
     subplot_imaging_dataset,
+    subplot_imaging_dataset_intro,
     subplot_imaging_dataset_list,
     fits_imaging,
 )
@@ -31,6 +32,11 @@ from autogalaxy.plot import (
     subplot_basis_image,
     subplot_galaxies,
     subplot_galaxy_images,
+    plot_magnification_2d,
+    plot_magnification_source_plane,
+    plot_magnification_source_plane_grid,
+    plot_magnification_uncertainty_2d,
+    magnification_fractional_error_2d_from,
     subplot_adapt_images,
     subplot_fit_imaging_of_galaxy,
     subplot_fit_dirty_images,
@@ -65,8 +71,12 @@ from autolens.interferometer.plot.fit_interferometer_plots import (
     subplot_tracer_from_fit as subplot_fit_interferometer_tracer,
     subplot_fit_interferometer_combined,
 )
-from autolens.point.plot.fit_point_plots import subplot_fit as subplot_fit_point
+from autolens.point.plot.fit_point_plots import (
+    subplot_fit as subplot_fit_point,
+    plot_image_with_points,
+)
 from autolens.point.plot.point_dataset_plots import subplot_dataset as subplot_point_dataset
+from autolens.point.plot.point_solver_plots import plot_point_solver
 
 from autolens.cluster.plot.cluster_plots import (
     plot_positions_overlay,
@@ -105,3 +115,5 @@ from autolens.lens.plot.sensitivity_plots import (
     subplot_sensitivity,
     subplot_figures_of_merit_grid as subplot_sensitivity_figures_of_merit,
 )
+
+from autolens.twins.plot.twin_plots import subplot_twin_comparison
